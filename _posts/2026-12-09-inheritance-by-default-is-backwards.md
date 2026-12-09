@@ -68,10 +68,10 @@ Sealed by default:
 
 ## Prior art
 
-This idea has been put to the C# team. In 2020, [csharplang#3235](https://github.com/dotnet/csharplang/issues/3235) asked for classes to be sealed by default unless declared `extendable`. Fred Silberberg, who works on the C# compiler at Microsoft, closed it the same day. The team judged it too breaking to consider, and an analyser was recommended instead. He said that if he could go back and change C# 1.0, sealing by default would be on his shortlist.<sup><a href="#appendix-a">a</a></sup>
+This idea has been put to the C# team. In 2020, [csharplang#3235](https://github.com/dotnet/csharplang/issues/3235) asked for classes to be sealed by default unless declared `extendable`. Fred Silberberg, who works on the C# compiler at Microsoft, closed it the same day. The team judged it too breaking to consider, and an analyser was recommended instead. He said that if he could go back and change C# 1.0, sealing by default would be on his shortlist.<sup><a href="#appendix-a" aria-label="See Appendix A">a</a></sup>
 {: #appendix-a-ref}
 
-In 2022, [csharplang#5631](https://github.com/dotnet/csharplang/discussions/5631) proposed a `virtual` class modifier so an analyser could tell which classes were meant to be inherited and which were not. It was closed in 2023 as out of scope for the language, again pointing at an analyser.<sup><a href="#appendix-b">b</a></sup> F# has had the [same suggestion](https://github.com/fsharp/fslang-suggestions/issues/1320), with `[<Sealed(false)>]`, closed as not planned.
+In 2022, [csharplang#5631](https://github.com/dotnet/csharplang/discussions/5631) proposed a `virtual` class modifier so an analyser could tell which classes were meant to be inherited and which were not. It was closed in 2023 as out of scope for the language, again pointing at an analyser.<sup><a href="#appendix-b" aria-label="See Appendix B">b</a></sup> F# has had the [same suggestion](https://github.com/fsharp/fslang-suggestions/issues/1320), with `[<Sealed(false)>]`, closed as not planned.
 {: #appendix-b-ref}
 
 ## Removing the default
