@@ -9,6 +9,6 @@ stylesheet: '/css/index.css'
       <p class="post-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date_to_string }}</time>{% if post.location %} &middot; {{ post.location }}{% endif %} &middot; {{ post.content | number_of_words | divided_by:180 | at_least:1 }} min read</p>
       <h2 class="h-post-title"><a href="{{ post.url | remove:'.html' }}">{{ post.title }}</a></h2>{% if post.image %}
       <a class="post-image" href="{{ post.url | remove:'.html' }}" aria-label="Read {{ post.title }}"><img src="{{ post.image }}" alt="" width="360" loading="lazy" /></a>{% endif %}
-{{ post.excerpt }}      <a class="read-more" href="{{ post.url | remove:'.html' }}">Read more<span class="sr-only">: {{ post.title }}</span></a>
+{{ post.excerpt }}{% assign read_more_url = post.url | remove:'.html' %}{% if post.content contains '<!--excerpt-->' %}{% assign read_more_url = read_more_url | append: '#excerpt-end' %}{% endif %}      <a class="read-more" href="{{ read_more_url }}">Read more<span class="sr-only">: {{ post.title }}</span></a>
     </article>
 {% endfor %}

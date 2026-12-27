@@ -111,6 +111,10 @@ p[id$="-ref"]:target {
     scroll-margin-top: 1rem;
 }
 
+#excerpt-end {
+    scroll-margin-top: 8rem;
+}
+
 section.related-posts {
     border-top: 1px solid var(--rule);
     padding-top: 2rem;
