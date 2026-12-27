@@ -1,9 +1,12 @@
 ---
 layout: post
 title: Shadow Stand-ups
+image: /img/shadow-standups.jpg
 tags:
 - teamwork
 ---
+
+<!-- Hero photo: "Silhouettes on textured concrete wall" by Marco Bianchetti on Unsplash, free license: https://unsplash.com/photos/silhouette-of-man-standing-near-wall-on-dark-area-HY5r718ee7U -->
 
 If you're doing agile, you're probably doing daily stand-ups. A good stand-up is useful. A bad stand-up is a waste of time.
 
