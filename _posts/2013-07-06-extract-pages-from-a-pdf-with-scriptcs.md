@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Extract Pages from a PDF Using Scriptcs
-location: Zurich
 tags:
 - scripting
 ---

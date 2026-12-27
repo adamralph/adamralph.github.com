@@ -1,7 +1,6 @@
 ---
 layout: post
 title: A New Blog for a New Year
-location: London Heathrow Terminal 1
 tags:
 - blogging
 ---

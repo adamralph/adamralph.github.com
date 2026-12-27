@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Introducing StyleCop.MSBuild
-location: Zurich
 tags:
 - releases
 ---

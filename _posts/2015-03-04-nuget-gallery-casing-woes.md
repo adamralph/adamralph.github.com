@@ -1,7 +1,6 @@
 ---
 layout: post
 title: How To Kill Your NuGet Package Through Casing
-location: Flims
 tags:
 - NuGet
 - OSS

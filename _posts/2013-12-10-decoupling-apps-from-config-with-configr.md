@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Decoupling Apps from Config with ConfigR
-location: Zurich
 tags:
 - scripting
 ---

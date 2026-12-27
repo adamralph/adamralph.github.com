@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Breaking changes in xBehave.net 0.11.0
-location: Zurich
 tags:
 - xBehave.net
 ---

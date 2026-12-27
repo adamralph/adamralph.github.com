@@ -1,7 +1,6 @@
 ---
 layout: post
 title: No Pull Request Is Too Small
-location: Zurich
 tags:
 - OSS
 ---

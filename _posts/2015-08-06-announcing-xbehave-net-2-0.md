@@ -2,7 +2,6 @@
 
 layout: post
 title: Announcing xBehave.net 2.0
-location: Zurich
 tags:
 - testing
 - xBehave.net

@@ -1,7 +1,6 @@
 ---
 layout: post
 title: OSS It Already!
-location: Flims
 tags:
 - OSS
 ---

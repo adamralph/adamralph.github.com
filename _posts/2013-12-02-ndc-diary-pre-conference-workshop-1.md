@@ -2,7 +2,6 @@
 
 layout: post
 title: NDC Diary—Pre-Conference Workshop Day 1
-location: London
 tags:
 - NDC
 ---

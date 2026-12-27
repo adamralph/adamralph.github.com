@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Blog = Weblog
-location: Zurich
 tags:
 - blogging
 ---

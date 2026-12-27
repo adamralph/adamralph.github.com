@@ -1,7 +1,6 @@
 ---
 layout: post
 title: PowerPoint and Word failing to open
-location: Flims
 tags:
 - sysadmin
 ---

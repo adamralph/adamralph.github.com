@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Guard Clause Abuse
-location: Sandhurst
 tags:
 - SOA
 - testing

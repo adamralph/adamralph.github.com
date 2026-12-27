@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Alternate Code for dotnetConf Test Driving .NET
-location: Zurich
 tags:
 - testing
 - xBehave.net

@@ -1,7 +1,6 @@
 ---
 layout: post
 title: The All Solution
-location: Zurich
 tags:
 - SOA
 - teamwork

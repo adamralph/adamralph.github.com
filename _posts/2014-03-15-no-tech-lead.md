@@ -5,7 +5,6 @@ title: No Tech Lead
 description: I've had many discussions about the notion of a 'tech lead' in a team of developers. It's something I feel passionate about as it affects both me personally and the entire software development industry.
 image: /img/no-tech-lead.svg
 social_image: /img/no-tech-lead.jpg
-location: Flims
 tags:
 - teamwork
 redirect_from:

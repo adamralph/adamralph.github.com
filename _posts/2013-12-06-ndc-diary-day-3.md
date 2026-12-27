@@ -2,7 +2,6 @@
 
 layout: post
 title: NDC Diary—Day 3
-location: London
 tags:
 - NDC
 ---

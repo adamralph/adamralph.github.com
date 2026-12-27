@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Windows 10 version 1803 broke my git SSH
-location: Copenhagen
 tags:
 - sysadmin
 ---

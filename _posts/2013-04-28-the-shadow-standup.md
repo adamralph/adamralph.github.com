@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Shadow Stand-ups
-location: Zurich
 tags:
 - teamwork
 ---
